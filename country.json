@@ -1,0 +1,565 @@
+{
+  "name": "Japan",
+  "slug": "japan",
+  "iso2": "JP",
+  "accent": "#BC002D",
+  "capital": "Tokyo",
+  "officialName": "Japan",
+  "tagline": "Kasumigaseki desks for My Number, kokumin kenko hoken, and MEXT",
+  "population": "≈123 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Japanese"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Kokumin kenko hoken and pension steps written for the Ministry of Health, Labour and Welfare",
+    "My Number card guidance pointed at the Digital Agency and the municipal desk",
+    "Prefecture and municipality routing for Tokyo, Osaka, and Hokkaido"
+  ],
+  "priorityServices": [
+    "health-labour-welfare",
+    "mext",
+    "digital-agency",
+    "internal-affairs",
+    "justice",
+    "finance"
+  ],
+  "nationalFocus": "Keeping My Number, health-insurance, and juminhyo requests on the Japanese ministry or municipal counter that holds them.",
+  "geo": {
+    "levels": [
+      "Prefecture",
+      "Municipality",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "Tokyo",
+        "districts": [
+          {
+            "name": "Shinjuku",
+            "areas": [
+              "Nishi-Shinjuku",
+              "Kabukicho",
+              "Okubo"
+            ]
+          },
+          {
+            "name": "Setagaya",
+            "areas": [
+              "Sangenjaya",
+              "Shimokitazawa",
+              "Futako-Tamagawa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Osaka",
+        "districts": [
+          {
+            "name": "Osaka City",
+            "areas": [
+              "Kita",
+              "Chuo",
+              "Namba"
+            ]
+          },
+          {
+            "name": "Sakai",
+            "areas": [
+              "Sakai",
+              "Naka",
+              "Higashi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hokkaido",
+        "districts": [
+          {
+            "name": "Sapporo",
+            "areas": [
+              "Chuo",
+              "Kita",
+              "Shiroishi"
+            ]
+          },
+          {
+            "name": "Hakodate",
+            "areas": [
+              "Suehiro",
+              "Yunokawa",
+              "Goryokaku"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aichi",
+        "districts": [
+          {
+            "name": "Nagoya",
+            "areas": [
+              "Naka",
+              "Nakamura",
+              "Chikusa"
+            ]
+          },
+          {
+            "name": "Toyota",
+            "areas": [
+              "Toyota City Center",
+              "Koromo",
+              "Takahashi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fukuoka",
+        "districts": [
+          {
+            "name": "Fukuoka City",
+            "areas": [
+              "Hakata",
+              "Chuo",
+              "Sawara"
+            ]
+          },
+          {
+            "name": "Kitakyushu",
+            "areas": [
+              "Kokura",
+              "Moji",
+              "Yahata"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Okinawa",
+        "districts": [
+          {
+            "name": "Naha",
+            "areas": [
+              "Kokusai-dori",
+              "Shuri",
+              "Tomari"
+            ]
+          },
+          {
+            "name": "Okinawa City",
+            "areas": [
+              "Koza",
+              "Mihama",
+              "Chuo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Emperor is the symbol of the state. The Diet designates the Prime Minister, who appoints the Cabinet.",
+  "executive": "Prime Minister Sanae Takaichi leads the Cabinet. Emperor Naruhito is the symbol of the state. The statutory ministries, including Health, Labour and Welfare and MEXT, continue under the Takaichi cabinet. Verified 2 December 2026.",
+  "repoDescription": "Japan citizen desk for the Takaichi Cabinet, the Ministry of Health, Labour and Welfare, MEXT, and the Digital Agency My Number card.",
+  "sources": [
+    "https://www.kantei.go.jp/",
+    "https://en.wikipedia.org/wiki/Second_Takaichi_cabinet"
+  ],
+  "ministries": [
+    {
+      "slug": "health-labour-welfare",
+      "name": "Ministry of Health, Labour and Welfare",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health, Labour and Welfare sets national health insurance, employees' insurance, pensions, and labour standards.",
+      "services": [
+        {
+          "name": "Kokumin kenko hoken enrollment",
+          "description": "A resident enrolls in national health insurance at the municipal counter under ministry rules Residents of Japan file this with Ministry of Health, Labour and Welfare."
+        },
+        {
+          "name": "Nenkin pension record",
+          "description": "An insured person asks the Japan Pension Service for a pension record Residents of Japan file this with Ministry of Health, Labour and Welfare."
+        },
+        {
+          "name": "Hello Work job-seeker registration",
+          "description": "A job seeker registers at Hello Work Residents of Japan file this with Ministry of Health, Labour and Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Kokumin kenko hoken enrollment when the applicant lives outside the main city",
+        "A Nenkin pension record file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Hello Work job-seeker registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Kokumin kenko hoken enrollment packet, matching the civil identity record.",
+        "Scan Nenkin pension record supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Kokumin kenko hoken enrollment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident enrolls in national health insurance at the municipal counter under ministry rules Residents of Japan file this with Ministry of Health, Labour and Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Kokumin kenko hoken enrollment form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Kokumin kenko hoken enrollment at Ministry of Health, Labour and Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "mext",
+      "name": "Ministry of Education, Culture, Sports, Science and Technology",
+      "icon": "GraduationCap",
+      "description": "MEXT sets the school curriculum, textbook approval, and the framework for universities and boards of education.",
+      "services": [
+        {
+          "name": "School enrollment at the board of education",
+          "description": "Parents complete enrollment with the municipal board of education Residents of Japan file this with Ministry of Education, Culture, Sports, Science and Technology."
+        },
+        {
+          "name": "Textbook approval query",
+          "description": "A school asks which textbooks MEXT has approved for the year Residents of Japan file this with Ministry of Education, Culture, Sports, Science and Technology."
+        },
+        {
+          "name": "University entrance certificate",
+          "description": "A graduate requests a certificate the university issues under MEXT rules Residents of Japan file this with Ministry of Education, Culture, Sports, Science and Technology."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts School enrollment at the board of education when the applicant lives outside the main city",
+        "A Textbook approval query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on University entrance certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School enrollment at the board of education packet, matching the civil identity record.",
+        "Scan Textbook approval query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School enrollment at the board of education",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents complete enrollment with the municipal board of education Residents of Japan file this with Ministry of Education, Culture, Sports, Science and Technology."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School enrollment at the board of education form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School enrollment at the board of education at Ministry of Education, Culture, Sports, Science and Technology and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "digital-agency",
+      "name": "Digital Agency",
+      "icon": "Radio",
+      "description": "The Digital Agency issues the My Number card and the digital window that other ministries increasingly require.",
+      "services": [
+        {
+          "name": "My Number card application",
+          "description": "Residents apply for the Individual Number Card at the municipality or online Residents of Japan file this with Digital Agency."
+        },
+        {
+          "name": "My Number card renewal",
+          "description": "A holder renews the card before the chip certificate expires Residents of Japan file this with Digital Agency."
+        },
+        {
+          "name": "MyNa Portal login",
+          "description": "A resident opens the Myna Portal to see linked insurance and tax notices Residents of Japan file this with Digital Agency."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts My Number card application when the applicant lives outside the main city",
+        "A My Number card renewal file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on MyNa Portal login after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the My Number card application packet, matching the civil identity record.",
+        "Scan My Number card renewal supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "My Number card application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for the Individual Number Card at the municipality or online Residents of Japan file this with Digital Agency."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the My Number card application form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge My Number card application at Digital Agency and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs and Communications",
+      "icon": "Landmark",
+      "description": "Internal Affairs oversees local administration, the juminhyo residence system, and communications licensing.",
+      "services": [
+        {
+          "name": "Juminhyo copy",
+          "description": "Residents request a residence-record copy at the municipal counter Residents of Japan file this with Ministry of Internal Affairs and Communications."
+        },
+        {
+          "name": "Moving-in notification",
+          "description": "A household files the moving-in notice that updates the juminhyo Residents of Japan file this with Ministry of Internal Affairs and Communications."
+        },
+        {
+          "name": "Seal registration",
+          "description": "A person registers a personal seal at the municipality Residents of Japan file this with Ministry of Internal Affairs and Communications."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Juminhyo copy when the applicant lives outside the main city",
+        "A Moving-in notification file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Seal registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Juminhyo copy packet, matching the civil identity record.",
+        "Scan Moving-in notification supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Juminhyo copy",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents request a residence-record copy at the municipal counter Residents of Japan file this with Ministry of Internal Affairs and Communications."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Juminhyo copy form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Juminhyo copy at Ministry of Internal Affairs and Communications and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "The Ministry of Justice keeps the koseki family register and houses the Immigration Services Agency.",
+      "services": [
+        {
+          "name": "Koseki certificate",
+          "description": "A person requests a family-register certificate from the municipal office that holds the koseki Residents of Japan file this with Ministry of Justice."
+        },
+        {
+          "name": "Residence status renewal",
+          "description": "A foreign resident renews a status of residence with the Immigration Services Agency Residents of Japan file this with Ministry of Justice."
+        },
+        {
+          "name": "Registration of a family event",
+          "description": "A birth, marriage, or death is filed so the koseki can be updated Residents of Japan file this with Ministry of Justice."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Koseki certificate when the applicant lives outside the main city",
+        "A Residence status renewal file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Registration of a family event after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Koseki certificate packet, matching the civil identity record.",
+        "Scan Residence status renewal supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Koseki certificate",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person requests a family-register certificate from the municipal office that holds the koseki Residents of Japan file this with Ministry of Justice."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Koseki certificate form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Koseki certificate at Ministry of Justice and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance supervises the National Tax Agency, which collects income tax and consumption tax.",
+      "services": [
+        {
+          "name": "Kakutei shinkoku final return",
+          "description": "Self-employed residents file the final income-tax return with the tax office Residents of Japan file this with Ministry of Finance."
+        },
+        {
+          "name": "Withholding slip check",
+          "description": "An employee checks the withholding slip against the tax-office record Residents of Japan file this with Ministry of Finance."
+        },
+        {
+          "name": "Consumption-tax filing",
+          "description": "A taxable business files the consumption-tax return Residents of Japan file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Kakutei shinkoku final return when the applicant lives outside the main city",
+        "A Withholding slip check file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Consumption-tax filing after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Kakutei shinkoku final return packet, matching the civil identity record.",
+        "Scan Withholding slip check supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Kakutei shinkoku final return",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Self-employed residents file the final income-tax return with the tax office Residents of Japan file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Kakutei shinkoku final return form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Kakutei shinkoku final return at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mlit",
+      "name": "Ministry of Land, Infrastructure, Transport and Tourism",
+      "icon": "Train",
+      "description": "This ministry handles vehicle inspection, housing policy, and the transport and tourism agencies.",
+      "services": [
+        {
+          "name": "Shaken vehicle inspection",
+          "description": "Owners complete the periodic vehicle inspection Residents of Japan file this with Ministry of Land, Infrastructure, Transport and Tourism."
+        },
+        {
+          "name": "Building confirmation",
+          "description": "A builder files for building confirmation before construction Residents of Japan file this with Ministry of Land, Infrastructure, Transport and Tourism."
+        },
+        {
+          "name": "Real-estate registration pointer",
+          "description": "An owner is pointed to the Legal Affairs Bureau registration that follows a land transaction Residents of Japan file this with Ministry of Land, Infrastructure, Transport and Tourism."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Shaken vehicle inspection when the applicant lives outside the main city",
+        "A Building confirmation file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Real-estate registration pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Shaken vehicle inspection packet, matching the civil identity record.",
+        "Scan Building confirmation supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Shaken vehicle inspection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Owners complete the periodic vehicle inspection Residents of Japan file this with Ministry of Land, Infrastructure, Transport and Tourism."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Shaken vehicle inspection form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Shaken vehicle inspection at Ministry of Land, Infrastructure, Transport and Tourism and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-forestry-fisheries",
+      "name": "Ministry of Agriculture, Forestry and Fisheries",
+      "icon": "Wheat",
+      "description": "Agriculture, Forestry and Fisheries runs farm programs, forestry, and fisheries management.",
+      "services": [
+        {
+          "name": "Farmland registration",
+          "description": "A farmer updates the farmland record used for support programs Residents of Japan file this with Ministry of Agriculture, Forestry and Fisheries."
+        },
+        {
+          "name": "Direct payment application",
+          "description": "An eligible farm applies for a direct payment Residents of Japan file this with Ministry of Agriculture, Forestry and Fisheries."
+        },
+        {
+          "name": "Fishing-right query",
+          "description": "A fisher asks which fishing right applies in the local cooperative area Residents of Japan file this with Ministry of Agriculture, Forestry and Fisheries."
+        }
+      ],
+      "commonIssues": [
+        "In Japan, which counter accepts Farmland registration when the applicant lives outside the main city",
+        "A Direct payment application file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Fishing-right query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmland registration packet, matching the civil identity record.",
+        "Scan Direct payment application supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmland registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the farmland record used for support programs Residents of Japan file this with Ministry of Agriculture, Forestry and Fisheries."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmland registration form must match the identity document Japan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmland registration at Ministry of Agriculture, Forestry and Fisheries and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
